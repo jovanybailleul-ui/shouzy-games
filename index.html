@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shou'zy Games — les mini-jeux de Chou'zy</title>
+  <meta name="description" content="Six mini-jeux gourmands et pédagogiques avec Chou'zy, la toque vivante : atelier de pâtisserie, mémoire, tour, cookie, assiette équilibrée et Chou'zy Crush.">
+  <link rel="icon" href="assets/logo-chouzy.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Sniglet&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/shouzy.css">
+  <link rel="stylesheet" href="css/jeux.css">
+  <script type="importmap">{ "imports": { "three": "./js/lib/three/three.module.js", "three/addons/": "./js/lib/three/addons/" } }</script>
+  <link rel="modulepreload" href="js/lib/three/three.module.js">
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage">
+      <canvas id="fx" width="1600" height="900"></canvas>
+      <div id="chargement">
+        <div>
+          <img src="assets/logo-chouzy.svg" alt="" width="260" height="214">
+          <p>Chou'zy met sa toque…</p>
+          <div class="jauge barre"><i style="width:100%"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/sprites-manifest.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/mascotte.js"></script>
+  <script src="js/decor.js"></script>
+  <script src="js/donnees.js"></script>
+  <script src="js/jeux/hub.js"></script>
+  <script src="js/fluide.js"></script>
+  <script src="js/jeux/atelier.js"></script>
+  <script src="js/jeux/labo.js"></script>
+  <script src="js/jeux/panique.js"></script>
+  <script src="js/jeux/sauve.js"></script>
+  <script src="js/jeux/memoire.js"></script>
+  <script src="js/jeux/crush.js"></script>
+  <script src="js/jeux/cookie.js"></script>
+  <script src="js/jeux/tour.js"></script>
+  <script src="js/jeux/assiette.js"></script>
+  <!-- four et frigo en 3D (three.js) : remplacent les versions en images -->
+  <script type="module" src="js/meubles3d.js"></script>
+  <script>
+    window.addEventListener('load', function () { SZ.fx.init(); SZ.demarrer(); });
+  </script>
+</body>
+</html>
